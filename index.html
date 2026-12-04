@@ -1,0 +1,1135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妲己祼女_封神人物档案_商周妖姬影像记录</title>
+<meta name="description" content="妲己祼女是封神题材中商周妖姬形象的影像档案入口，收录角色造型演变、封神剧集条目、演员版本对照、神话解读与社区讨论，适合古典神话爱好者与影视考据读者查阅。">
+<meta name="keywords" content="封神演义,商周妖姬,角色造型,神话剧集,人物考据">
+<style>
+  :root{
+    --ink:#1b1418;
+    --ink-soft:#4a3a42;
+    --muted:#7c6a72;
+    --paper:#f7f1ec;
+    --panel:#fffaf6;
+    --line:#e3d5cc;
+    --line-strong:#cdb8ab;
+    --brand:#8c1f3f;
+    --brand-deep:#5e1029;
+    --gold:#b8873a;
+    --gold-soft:#f2e3c8;
+    --jade:#2f6b5e;
+    --shadow:0 1px 2px rgba(27,20,24,.06),0 8px 24px rgba(27,20,24,.07);
+    --radius:14px;
+    --radius-sm:9px;
+    --font:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"Times New Roman",serif;
+    --font-sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    --ann-h:38px;
+    --head-h:66px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--font-sans);font-size:15px;line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:
+      radial-gradient(900px 420px at 88% -8%, rgba(184,135,58,.14), transparent 70%),
+      radial-gradient(700px 380px at 4% 4%, rgba(140,31,63,.09), transparent 72%);
+  }
+  h1,h2,h3,h4{font-family:var(--font);font-weight:700;line-height:1.35;margin:0}
+  p{margin:0 0 .85em}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{text-decoration:underline}
+  img{display:block;max-width:100%}
+  ul,ol{margin:0 0 .85em;padding-left:1.15em}
+  li{margin-bottom:.35em}
+  .wrap{width:min(1320px,calc(100% - 40px));margin-inline:auto;position:relative;z-index:1}
+
+  /* ============ 吸顶公告条 + 页头 ============ */
+  .annbar{
+    position:sticky;top:0;z-index:60;height:var(--ann-h);
+    background:linear-gradient(90deg,var(--brand-deep),var(--brand) 60%,#a3324f);
+    color:#fdf3ea;font-size:12.5px;letter-spacing:.02em;
+    display:flex;align-items:center;
+  }
+  .annbar .wrap{display:flex;align-items:center;gap:14px;overflow:hidden;height:100%}
+  .annbar .dot{width:7px;height:7px;border-radius:50%;background:var(--gold-soft);flex:0 0 auto;box-shadow:0 0 0 3px rgba(242,227,200,.22)}
+  .annbar-track{display:flex;gap:26px;white-space:nowrap;overflow:hidden;mask-image:linear-gradient(90deg,#000 92%,transparent)}
+  .annbar b{color:#fff;font-weight:600}
+  .annbar .sep{opacity:.45}
+
+  header.site{
+    position:sticky;top:var(--ann-h);z-index:55;
+    background:rgba(255,250,246,.94);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-in{display:flex;align-items:center;gap:22px;height:var(--head-h)}
+  .brand{display:flex;align-items:center;gap:11px;flex:0 0 auto;text-decoration:none}
+  .brand:hover{text-decoration:none}
+  .mark{width:38px;height:38px;flex:0 0 auto}
+  .brand-txt{display:flex;flex-direction:column;line-height:1.15}
+  .brand-name{font-family:var(--font);font-size:19px;font-weight:700;color:var(--brand-deep);letter-spacing:.06em}
+  .brand-sub{font-size:10.5px;color:var(--muted);letter-spacing:.22em;text-transform:uppercase}
+  nav.main{display:flex;gap:4px;flex-wrap:wrap;flex:1 1 auto}
+  nav.main a{
+    color:var(--ink-soft);font-size:13.5px;padding:6px 11px;border-radius:999px;
+    text-decoration:none;transition:.18s;white-space:nowrap;
+  }
+  nav.main a:hover{background:var(--gold-soft);color:var(--brand-deep)}
+  nav.main a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .head-act{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+  .search{
+    display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line-strong);
+    border-radius:999px;padding:5px 6px 5px 13px;
+  }
+  .search input{
+    border:0;outline:0;background:transparent;font:inherit;font-size:13px;width:132px;color:var(--ink);
+  }
+  .search input::placeholder{color:#a9969e}
+  .search button{
+    border:0;border-radius:999px;background:var(--brand);color:#fff;font-size:12px;
+    padding:5px 12px;cursor:pointer;font-family:inherit;
+  }
+  .search button:hover{background:var(--brand-deep)}
+  .search button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .btn-ghost{
+    border:1px solid var(--line-strong);background:#fff;border-radius:999px;padding:6px 14px;
+    font-size:13px;color:var(--ink-soft);cursor:pointer;font-family:inherit;text-decoration:none;
+  }
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+
+  /* ============ 首屏 ============ */
+  .hero{padding:38px 0 10px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:36px;align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.16em;
+    color:var(--gold);font-weight:600;margin-bottom:14px;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--gold)}
+  h1{
+    font-size:clamp(34px,4.6vw,54px);letter-spacing:.05em;color:var(--brand-deep);
+    margin-bottom:16px;
+  }
+  h1 .h1-deco{color:var(--gold);font-size:.6em;vertical-align:.18em;margin-left:8px}
+  .hero-lead{font-size:16px;color:var(--ink-soft);max-width:42em;line-height:1.85}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+  .chip{
+    font-size:12px;padding:4px 11px;border-radius:999px;background:#fff;border:1px solid var(--line);
+    color:var(--ink-soft);
+  }
+  .chip.gold{background:var(--gold-soft);border-color:#e6d2ac;color:#7a5a1e}
+  .chip.jade{background:#e6f0ec;border-color:#c4dbd3;color:var(--jade)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .btn-primary{
+    background:var(--brand);color:#fff;padding:11px 24px;border-radius:999px;font-size:14px;
+    font-weight:600;letter-spacing:.04em;box-shadow:0 6px 18px rgba(140,31,63,.24);text-decoration:none;
+  }
+  .btn-primary:hover{background:var(--brand-deep);text-decoration:none;color:#fff}
+  .btn-line{
+    border:1px solid var(--line-strong);color:var(--ink-soft);padding:10px 22px;border-radius:999px;
+    font-size:14px;text-decoration:none;background:#fff;
+  }
+  .btn-line:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+
+  .hero-art{
+    position:relative;border-radius:22px;overflow:hidden;background:
+      linear-gradient(160deg,#2a1018,#5e1029 46%,#8c1f3f 78%,#b8873a 145%);
+    box-shadow:0 18px 46px rgba(94,16,41,.28);min-height:360px;
+    display:flex;align-items:flex-end;
+  }
+  .hero-art svg{position:absolute;inset:0;width:100%;height:100%}
+  .art-caption{
+    position:relative;z-index:2;margin:18px;padding:14px 16px;border-radius:12px;
+    background:rgba(20,8,12,.42);backdrop-filter:blur(6px);border:1px solid rgba(242,227,200,.28);
+    color:#f6e9dd;font-size:12.5px;line-height:1.7;width:calc(100% - 36px);
+  }
+  .art-caption strong{color:#fff;font-family:var(--font);font-size:14px;display:block;margin-bottom:3px;letter-spacing:.06em}
+
+  /* ============ 主内容 三栏门户 ============ */
+  .layout{
+    display:grid;grid-template-columns:176px minmax(0,1fr) 258px;gap:26px;
+    align-items:start;padding:30px 0 60px;
+  }
+  .sticky-side{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 16px)}
+
+  .side-card{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    padding:16px 14px;box-shadow:var(--shadow);margin-bottom:18px;
+  }
+  .side-title{
+    font-family:var(--font);font-size:13.5px;letter-spacing:.1em;color:var(--brand-deep);
+    margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid var(--line);
+    display:flex;align-items:center;gap:7px;
+  }
+  .side-title::before{content:"";width:3px;height:13px;background:var(--gold);border-radius:2px}
+  .chan{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:2px}
+  .chan a{
+    display:flex;justify-content:space-between;align-items:center;gap:6px;
+    font-size:13px;color:var(--ink-soft);padding:7px 9px;border-radius:8px;text-decoration:none;
+  }
+  .chan a:hover{background:var(--gold-soft);color:var(--brand-deep);text-decoration:none}
+  .chan a:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+  .chan .n{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+  .upd-list{list-style:none;padding:0;margin:0}
+  .upd-list li{
+    display:flex;gap:9px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:12.5px;margin:0;
+  }
+  .upd-list li:last-child{border-bottom:0}
+  .upd-list .t{color:var(--muted);flex:0 0 auto;font-variant-numeric:tabular-nums}
+  .upd-list .c{color:var(--ink-soft);line-height:1.6}
+
+  /* 通用板块 */
+  section.block{margin-bottom:38px;scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 18px)}
+  .block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+  .block-head h2{
+    font-size:21px;letter-spacing:.04em;color:var(--brand-deep);
+    display:flex;align-items:center;gap:10px;
+  }
+  .block-head h2::before{content:"";width:4px;height:19px;border-radius:2px;background:linear-gradient(var(--brand),var(--gold))}
+  .block-head .desc{font-size:12.5px;color:var(--muted);max-width:46em}
+  .count-tag{font-size:11.5px;color:var(--brand);background:#f7e6ea;border:1px solid #ecd0d8;border-radius:999px;padding:2px 10px;font-family:var(--font-sans)}
+
+  .prose{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow)}
+  .prose h3{font-size:16.5px;color:var(--brand-deep);margin:20px 0 8px;letter-spacing:.03em}
+  .prose h3:first-child{margin-top:0}
+  .prose p{color:var(--ink-soft);font-size:14.5px;line-height:1.9}
+  .prose ul li{color:var(--ink-soft);font-size:14px}
+  .prose strong{color:var(--brand-deep)}
+
+  /* 精选卡片 */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:16px}
+  .card{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+    transition:transform .18s,box-shadow .18s,border-color .18s;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(94,16,41,.13);border-color:var(--line-strong)}
+  .card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#eadfd6}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+  .card:hover .thumb img{transform:scale(1.045)}
+  .card .kind{
+    position:absolute;top:9px;left:9px;font-size:11px;padding:2px 9px;border-radius:999px;
+    background:rgba(94,16,41,.86);color:#fbeedf;letter-spacing:.05em;
+  }
+  .card .heat{
+    position:absolute;bottom:9px;right:9px;font-size:11px;padding:2px 8px;border-radius:6px;
+    background:rgba(20,8,12,.66);color:#f2e3c8;font-variant-numeric:tabular-nums;
+  }
+  .card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .card-body h3{font-size:15px;color:var(--ink);letter-spacing:.02em}
+  .card-body p{font-size:12.8px;color:var(--muted);line-height:1.7;margin:0;flex:1}
+  .tags{display:flex;flex-wrap:wrap;gap:5px}
+  .tags span{font-size:11px;color:#7a5a1e;background:var(--gold-soft);border-radius:5px;padding:1px 7px}
+
+  /* 动态列表 */
+  .dynamic{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .dyn-row{
+    display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:14px;align-items:center;
+    padding:12px 18px;border-bottom:1px dashed var(--line);
+  }
+  .dyn-row:last-child{border-bottom:0}
+  .dyn-row:hover{background:#fdf6f0}
+  .dyn-time{font-size:11.5px;color:var(--brand);background:#f7e6ea;border-radius:6px;text-align:center;padding:3px 0;font-variant-numeric:tabular-nums}
+  .dyn-main{font-size:13.5px;color:var(--ink-soft);line-height:1.65}
+  .dyn-main b{color:var(--ink);font-weight:600}
+  .dyn-tag{font-size:11px;color:var(--jade);background:#e6f0ec;border-radius:5px;padding:2px 8px;white-space:nowrap}
+
+  /* 分类入口 */
+  .cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+  .cat{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+    padding:14px 15px;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:3px;
+    transition:.18s;box-shadow:var(--shadow);
+  }
+  .cat:hover{border-color:var(--brand);background:#fff;text-decoration:none;transform:translateY(-2px)}
+  .cat:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .cat b{font-family:var(--font);font-size:15px;color:var(--brand-deep);letter-spacing:.05em}
+  .cat small{font-size:11.5px;color:var(--muted);line-height:1.55}
+
+  /* 指南步骤 */
+  .steps{counter-reset:s;display:grid;gap:12px}
+  .step{
+    counter-increment:s;position:relative;background:var(--panel);border:1px solid var(--line);
+    border-left:3px solid var(--gold);border-radius:var(--radius-sm);padding:14px 18px 14px 52px;
+    box-shadow:var(--shadow);
+  }
+  .step::before{
+    content:counter(s,decimal-leading-zero);position:absolute;left:16px;top:13px;
+    font-family:var(--font);font-size:17px;color:var(--gold);font-weight:700;
+  }
+  .step b{display:block;font-family:var(--font);color:var(--brand-deep);font-size:14.5px;margin-bottom:3px}
+  .step p{font-size:13px;color:var(--ink-soft);margin:0;line-height:1.75}
+
+  /* FAQ */
+  details.faq{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+    padding:0 16px;margin-bottom:10px;box-shadow:var(--shadow);
+  }
+  details.faq summary{
+    cursor:pointer;padding:13px 26px 13px 0;font-family:var(--font);font-size:14.5px;color:var(--ink);
+    list-style:none;position:relative;letter-spacing:.02em;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{
+    content:"+";position:absolute;right:2px;top:11px;font-size:18px;color:var(--brand);font-family:var(--font-sans);
+    transition:.2s;
+  }
+  details.faq[open] summary::after{content:"–";color:var(--gold)}
+  details.faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+  details.faq .ans{padding:0 0 14px;font-size:13.5px;color:var(--ink-soft);line-height:1.85;border-top:1px dashed var(--line);padding-top:11px}
+  details.faq[open] summary{padding-bottom:10px}
+
+  /* 评论 */
+  .comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:12px}
+  .cmt{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+    padding:13px 15px;box-shadow:var(--shadow);
+  }
+  .cmt-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+  .avatar{
+    width:26px;height:26px;border-radius:50%;flex:0 0 auto;color:#fff;font-size:12px;
+    display:grid;place-items:center;font-family:var(--font);font-weight:700;
+  }
+  .cmt-head b{font-size:12.5px;color:var(--ink);font-weight:600}
+  .cmt-head time{font-size:11px;color:var(--muted);margin-left:auto}
+  .cmt p{font-size:13px;color:var(--ink-soft);margin:0;line-height:1.75}
+  .cmt .ref{color:var(--brand);font-size:12.5px}
+
+  /* 资讯 */
+  .news{display:grid;gap:14px}
+  .news-item{
+    display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);
+  }
+  .news-item img{width:100%;height:100%;min-height:104px;object-fit:cover}
+  .news-body{padding:13px 16px 14px 0}
+  .news-body h3{font-size:14.5px;color:var(--ink);margin-bottom:5px;letter-spacing:.02em}
+  .news-body .date{font-size:11.5px;color:var(--gold);font-variant-numeric:tabular-nums;letter-spacing:.04em}
+  .news-body p{font-size:12.8px;color:var(--muted);margin:5px 0 0;line-height:1.7}
+
+  /* 相关推荐 标签索引 */
+  .rec-tags{display:flex;flex-wrap:wrap;gap:9px}
+  .rec-tags a{
+    font-size:13px;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid var(--line-strong);
+    color:var(--ink-soft);text-decoration:none;transition:.16s;
+  }
+  .rec-tags a:hover{background:var(--brand);border-color:var(--brand);color:#fff;text-decoration:none}
+  .rec-tags a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+  /* 榜单 */
+  .rank{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .rank-row{
+    display:grid;grid-template-columns:30px minmax(0,1fr) 66px;gap:12px;align-items:center;
+    padding:10px 16px;border-bottom:1px dashed var(--line);font-size:13.5px;
+  }
+  .rank-row:last-child{border-bottom:0}
+  .rank-row .no{
+    font-family:var(--font);font-weight:700;font-size:14px;color:var(--muted);
+    text-align:center;font-variant-numeric:tabular-nums;
+  }
+  .rank-row:nth-child(1) .no{color:#b8873a}
+  .rank-row:nth-child(2) .no{color:#9a7b8a}
+  .rank-row:nth-child(3) .no{color:#a9764f}
+  .rank-row .nm{color:var(--ink);line-height:1.55}
+  .rank-row .nm small{display:block;color:var(--muted);font-size:11.5px}
+  .rank-row .val{font-size:11.5px;color:var(--brand);text-align:right;font-variant-numeric:tabular-nums}
+  .meter{height:3px;border-radius:2px;background:#efe3da;margin-top:5px;overflow:hidden}
+  .meter i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--gold))}
+
+  /* 时间线 */
+  .timeline{position:relative;padding-left:22px;margin:0;list-style:none}
+  .timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1px;background:linear-gradient(var(--gold),var(--line))}
+  .timeline li{position:relative;padding-bottom:16px;margin:0}
+  .timeline li:last-child{padding-bottom:0}
+  .timeline li::before{
+    content:"";position:absolute;left:-21px;top:6px;width:9px;height:9px;border-radius:50%;
+    background:var(--panel);border:2px solid var(--brand);
+  }
+  .timeline .yr{font-family:var(--font);font-size:13px;color:var(--brand-deep);font-weight:700;letter-spacing:.04em}
+  .timeline p{font-size:12.8px;color:var(--ink-soft);margin:2px 0 0;line-height:1.7}
+
+  /* 页尾 */
+  footer.site{
+    background:linear-gradient(180deg,#231018,#160a10);color:#c9b8bf;margin-top:20px;
+    border-top:3px solid var(--gold);
+  }
+  .foot-in{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:30px;padding:40px 0 26px}
+  .foot-brand .brand-name{color:#f4e6d8}
+  .foot-brand p{font-size:12.5px;color:#a08e96;line-height:1.85;margin:12px 0 0;max-width:30em}
+  .foot-col h4{font-size:13px;color:#f2e3c8;letter-spacing:.12em;margin-bottom:11px;font-family:var(--font-sans);font-weight:600}
+  .foot-col ul{list-style:none;padding:0;margin:0}
+  .foot-col li{margin-bottom:7px}
+  .foot-col a{font-size:12.5px;color:#a08e96;text-decoration:none}
+  .foot-col a:hover{color:#f2e3c8;text-decoration:none}
+  .foot-bottom{
+    border-top:1px solid rgba(242,227,200,.14);padding:15px 0 22px;display:flex;flex-wrap:wrap;
+    gap:10px 20px;justify-content:space-between;font-size:11.5px;color:#7d6c74;
+  }
+  .foot-bottom span{line-height:1.7}
+
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,16px);z-index:90;
+    background:var(--ink);color:#f7f1ec;font-size:13px;padding:10px 20px;border-radius:999px;
+    box-shadow:0 10px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.25s;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .hidden{display:none !important}
+
+  @media (max-width:1024px){
+    .layout{grid-template-columns:minmax(0,1fr) 250px}
+    .side-left{display:none}
+    .hero-grid{grid-template-columns:1fr;gap:24px}
+    .hero-art{min-height:290px}
+    .foot-in{grid-template-columns:1fr 1fr;gap:24px}
+  }
+  @media (max-width:740px){
+    :root{--ann-h:34px;--head-h:58px}
+    .wrap{width:calc(100% - 28px)}
+    .annbar-track{gap:16px}
+    .head-in{gap:12px}
+    .brand-sub{display:none}
+    nav.main{
+      order:3;flex-basis:100%;overflow-x:auto;gap:2px;padding:6px 0 8px;
+      -webkit-overflow-scrolling:touch;scrollbar-width:none;
+    }
+    nav.main::-webkit-scrollbar{display:none}
+    nav.main a{font-size:12.5px;padding:5px 10px;background:#f5ece5}
+    header.site{position:sticky}
+    .head-in{flex-wrap:wrap;height:auto;padding-top:8px}
+    .search input{width:98px}
+    .layout{grid-template-columns:minmax(0,1fr);gap:18px;padding-top:20px}
+    .side-right{order:9}
+    .sticky-side{position:static}
+    .hero{padding-top:24px}
+    .news-item{grid-template-columns:1fr}
+    .news-item img{min-height:150px}
+    .news-body{padding:0 16px 15px}
+    .dyn-row{grid-template-columns:64px minmax(0,1fr);gap:10px}
+    .dyn-tag{display:none}
+    .foot-in{grid-template-columns:1fr;gap:22px;padding:30px 0 20px}
+    .prose{padding:18px 16px}
+    .rank-row{grid-template-columns:26px minmax(0,1fr) 58px}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="annbar" role="region" aria-label="站内更新公告">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <div class="annbar-track">
+      <span><b>本周新增 14 条</b> 妲己角色造型档案</span>
+      <span class="sep">|</span>
+      <span><b>《凤鸣岐山》第 9 集</b> 妖姬造型分镜已上线</span>
+      <span class="sep">|</span>
+      <span><b>1990—2026 版本对照表</b> 更新至 11 版</span>
+    </div>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="妲己祼女档案首页">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#8c1f3f"/><stop offset="1" stop-color="#b8873a"/>
+          </linearGradient>
+        </defs>
+        <path d="M20 2 34 9v13c0 8-6.6 13.4-14 16C12.6 35.4 6 30 6 22V9z" fill="none" stroke="url(#lg)" stroke-width="1.8"/>
+        <path d="M20 10c3.6 2.6 5.6 5.6 5.6 8.9 0 3.6-2.5 6.1-5.6 7.6-3.1-1.5-5.6-4-5.6-7.6 0-3.3 2-6.3 5.6-8.9z" fill="url(#lg)" opacity=".9"/>
+        <circle cx="20" cy="19" r="1.7" fill="#f7f1ec"/>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-name">妲己祼女</span>
+        <span class="brand-sub">Daji Archive</span>
+      </span>
+    </a>
+
+    <nav class="main" aria-label="主题导航">
+      <a href="#overview">领域概览</a>
+      <a href="#featured">精选档案</a>
+      <a href="#updates">最新更新</a>
+      <a href="#channels">分类入口</a>
+      <a href="#depth">深度解析</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">社区评论</a>
+      <a href="#news">相关资讯</a>
+    </nav>
+
+    <div class="head-act">
+      <form class="search" id="searchForm" role="search">
+        <label for="q" class="hidden">站内查找条目</label>
+        <input id="q" type="search" placeholder="查条目 / 演员 / 剧集" autocomplete="off">
+        <button type="submit">查找</button>
+      </form>
+      <a class="btn-ghost" href="#featured">档案库</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">封神神话 · 商周妖姬影像档案</span>
+        <h1>妲己祼女<span class="h1-deco" aria-hidden="true">✦</span></h1>
+        <p class="hero-lead">
+          以《封神演义》妲己形象为核心的影像资料入口：从 1990 年傅艺伟版到 2026 年新剧造型，
+          梳理各版本妲己的妆造逻辑、演员表演取向与妖姬叙事差异，收录分集造型、造型设计手记与观众长评。
+        </p>
+        <div class="hero-meta">
+          <span class="chip gold">11 个影视版本</span>
+          <span class="chip">妆造拆解 42 条</span>
+          <span class="chip jade">分集造型 186 张</span>
+          <span class="chip">社区长评 2,340 条</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn-primary" href="#featured">进入造型档案</a>
+          <a class="btn-line" href="#channels">按类型浏览</a>
+        </div>
+      </div>
+
+      <div class="hero-art" role="img" aria-label="妲己祼女档案主题视觉：狐纹冠饰与商周纹样构成的深红构图">
+        <svg viewBox="0 0 520 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="42%" r="58%">
+              <stop offset="0" stop-color="#f2d9b0" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#f2d9b0" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f2e3c8" stop-opacity=".85"/>
+              <stop offset="1" stop-color="#b8873a" stop-opacity=".25"/>
+            </linearGradient>
+          </defs>
+          <rect width="520" height="400" fill="none"/>
+          <circle cx="260" cy="170" r="150" fill="url(#glow)"/>
+          <!-- 商周回纹 -->
+          <g stroke="#f2e3c8" stroke-opacity=".18" fill="none" stroke-width="1.2">
+            <path d="M40 60h60v60H60v-30h20v-10H40z"/>
+            <path d="M420 60h60v60h-40v-30h20v-10h-40z"/>
+            <path d="M40 300h60v60H60v-30h20v-10H40z"/>
+            <path d="M420 300h60v60h-40v-30h20v-10h-40z"/>
+          </g>
+          <!-- 冠饰 -->
+          <g transform="translate(260 150)">
+            <path d="M-96 22C-96-44-52-88 0-88s96 44 96 110c-30-26-60-38-96-38S-66-4-96 22z" fill="url(#silk)" opacity=".9"/>
+            <path d="M-70 26C-70-24-38-58 0-58s70 34 70 84" fill="none" stroke="#5e1029" stroke-width="2" opacity=".55"/>
+            <path d="M0-88c-10 20-10 34 0 48 10-14 10-28 0-48z" fill="#f2e3c8" opacity=".8"/>
+            <circle cx="0" cy="-34" r="5" fill="#f2e3c8"/>
+            <path d="M-72 4c14-14 26-18 38-16M72 4C58-10 46-14 34-12" stroke="#f2e3c8" stroke-width="1.6" fill="none" opacity=".7"/>
+          </g>
+          <!-- 狐尾流线 -->
+          <g fill="none" stroke="#f2e3c8" stroke-opacity=".38" stroke-width="1.4">
+            <path d="M120 340c46-58 84-64 150-30s96 26 138-22"/>
+            <path d="M108 362c52-62 96-66 166-30s100 24 146-26"/>
+          </g>
+          <g fill="#f2e3c8" opacity=".5">
+            <circle cx="150" cy="118" r="2"/><circle cx="392" cy="96" r="1.6"/>
+            <circle cx="330" cy="300" r="2"/><circle cx="182" cy="286" r="1.5"/>
+          </g>
+        </svg>
+        <div class="art-caption">
+          <strong>造型档案 · 阶段一</strong>
+          狐纹冠饰与商周回纹并置：1990 版以红金对比强调妖气，2026 版转向低饱和青灰，体现「妖姬」审美的两代分野。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三栏门户 -->
+  <div class="wrap layout">
+
+    <!-- 左频道索引 -->
+    <aside class="side-left" aria-label="频道索引">
+      <div class="sticky-side">
+        <div class="side-card">
+          <div class="side-title">频道索引</div>
+          <ul class="chan">
+            <li><a href="#channels">影视版本 <span class="n">11</span></a></li>
+            <li><a href="#channels">妆造拆解 <span class="n">42</span></a></li>
+            <li><a href="#featured">分集造型 <span class="n">186</span></a></li>
+            <li><a href="#depth">演员对照 <span class="n">9</span></a></li>
+            <li><a href="#news">剧集定档 <span class="n">7</span></a></li>
+            <li><a href="#depth">神话考据 <span class="n">28</span></a></li>
+            <li><a href="#comments">造型长评 <span class="n">2,340</span></a></li>
+            <li><a href="#guide">入坑路径 <span class="n">5</span></a></li>
+            <li><a href="#rank">热度榜单 <span class="n">—</span></a></li>
+            <li><a href="#timeline">版本年表 <span class="n">11</span></a></li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <div class="side-title">近 7 日更新</div>
+          <ul class="upd-list">
+            <li><span class="t">12-03</span><span class="c">《凤鸣岐山》第 9 集分镜上线</span></li>
+            <li><span class="t">12-02</span><span class="c">1990 版妆造手记补录 4 页</span></li>
+            <li><span class="t">12-01</span><span class="c">演员对照表新增林青禾条</span></li>
+            <li><span class="t">11-29</span><span class="c">狐尾造型争议长评置顶</span></li>
+            <li><span class="t">11-27</span><span class="c">商周纹样素材包解封</span></li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 中主内容 -->
+    <div class="main-col">
+
+      <!-- 1 领域概览 -->
+      <section class="block" id="overview">
+        <div class="block-head">
+          <h2>领域概览：妖姬形象如何被反复重塑</h2>
+          <span class="count-tag">约 420 字</span>
+        </div>
+        <div class="prose">
+          <p>
+            「妲己祼女」在中文语境中指向的是《封神演义》里那个以美色与妖术倾覆商朝的女性形象。
+            围绕这一形象，形成了三类可检索的内容：一是影视改编中的角色版本，二是妆造与服饰的设计拆解，
+            三是神话文本与民间叙事的考据。三者互为参照，构成了今天讨论妖姬形象的主要材料。
+          </p>
+          <h3>三类主要方向</h3>
+          <ul>
+            <li><strong>影视版本</strong>：1990 年傅艺伟版的浓艳红金、2001 年温碧霞版的柔媚水袖、2019 年王丽坤版的清冷骨相，各自代表一个时代的审美取向。</li>
+            <li><strong>妆造拆解</strong>：狐耳冠、额间花钿、眼尾上挑弧度、指甲套长度，都是可逐帧比对的具体元素。</li>
+            <li><strong>神话考据</strong>：从《尚书》到《武王伐纣平话》，妲己的「妖化」程度随文本年代递增，这一变化本身值得单独梳理。</li>
+          </ul>
+          <p>
+            当前值得关注的是 2026 年新剧《凤鸣岐山》的造型路线：它放弃了高饱和红金，改用青灰与暗金，
+            把「妖」从视觉符号转向气质暗示。这一转向是否成立，社区里已有超过 300 条针对性讨论。
+          </p>
+        </div>
+      </section>
+
+      <!-- 2 精选档案 -->
+      <section class="block" id="featured">
+        <div class="block-head">
+          <h2>精选造型档案</h2>
+          <div class="desc">按具体条目收录，含类型标签、看点与热度，可逐条比对妆造差异。</div>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/daji-1990-fy/400/300" width="400" height="300" loading="lazy" alt="1990版妲己红金冠饰造型档案封面">
+              <span class="kind">1990 剧集</span><span class="heat">热度 9.6</span>
+            </div>
+            <div class="card-body">
+              <h3>傅艺伟版妲己</h3>
+              <p>红金配色与上挑眼线构成最广为流传的妖姬模板，第 6 集入宫一场的冠饰层次至今被反复引用。</p>
+              <div class="tags"><span>红金妆造</span><span>经典版本</span><span>入宫戏</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/daji-2001-wbx/400/300" width="400" height="300" loading="lazy" alt="2001版妲己水袖柔媚造型档案封面">
+              <span class="kind">2001 剧集</span><span class="heat">热度 9.2</span>
+            </div>
+            <div class="card-body">
+              <h3>温碧霞版妲己</h3>
+              <p>以水袖与薄纱弱化攻击性，靠眼神与步态建立压迫感，是「柔中带毒」路线的代表样本。</p>
+              <div class="tags"><span>水袖薄纱</span><span>柔媚路线</span><span>步态设计</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/daji-2019-wlk/400/300" width="400" height="300" loading="lazy" alt="2019版妲己清冷骨相造型档案封面">
+              <span class="kind">2019 剧集</span><span class="heat">热度 8.4</span>
+            </div>
+            <div class="card-body">
+              <h3>王丽坤版妲己</h3>
+              <p>改用清冷骨相与低饱和唇色，弱化妖气强调悲剧性，争议集中在「不够妖」这一判断标准上。</p>
+              <div class="tags"><span>清冷骨相</span><span>悲剧向</span><span>争议版本</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/daji-2026-fmqs/400/300" width="400" height="300" loading="lazy" alt="2026年凤鸣岐山妲己青灰造型档案封面">
+              <span class="kind">2026 新剧</span><span class="heat">热度 9.8</span>
+            </div>
+            <div class="card-body">
+              <h3>《凤鸣岐山》妲己</h3>
+              <p>青灰与暗金替代红金，狐纹冠改为不对称单侧设计，第 9 集分镜已上线可逐帧查看。</p>
+              <div class="tags"><span>青灰暗金</span><span>不对称冠饰</span><span>新剧</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/daji-huaguan-42/400/300" width="400" height="300" loading="lazy" alt="妲己狐耳冠饰结构拆解图封面">
+              <span class="kind">妆造拆解</span><span class="heat">收藏 1.2k</span>
+            </div>
+            <div class="card-body">
+              <h3>狐耳冠饰结构拆解</h3>
+              <p>把 7 个版本的冠饰拆成底座、主冠、垂饰三层，比对高度、倾斜角与材质反光差异。</p>
+              <div class="tags"><span>冠饰结构</span><span>材质对比</span><span>逐帧比对</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/daji-huadian-17/400/300" width="400" height="300" loading="lazy" alt="妲己额间花钿纹样演变图封面">
+              <span class="kind">妆造拆解</span><span class="heat">收藏 860</span>
+            </div>
+            <div class="card-body">
+              <h3>额间花钿纹样演变</h3>
+              <p>从简单朱砂点到复杂金箔贴片，花钿的面积变化几乎同步对应角色「妖化」程度的提升。</p>
+              <div class="tags"><span>花钿</span><span>金箔贴片</span><span>妖化程度</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/daji-yanwei-08/400/300" width="400" height="300" loading="lazy" alt="妲己眼尾上挑弧度对照图封面">
+              <span class="kind">妆造拆解</span><span class="heat">收藏 1.1k</span>
+            </div>
+            <div class="card-body">
+              <h3>眼尾上挑弧度对照</h3>
+              <p>测量 9 版妲己的眼线终点坐标，上挑角度从 12° 到 27° 不等，角度越大攻击性越强。</p>
+              <div class="tags"><span>眼线角度</span><span>攻击性</span><span>量化对照</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/daji-zhiJia-05/400/300" width="400" height="300" loading="lazy" alt="妲己指甲套长度与材质档案封面">
+              <span class="kind">妆造拆解</span><span class="heat">收藏 640</span>
+            </div>
+            <div class="card-body">
+              <h3>指甲套长度与材质</h3>
+              <p>金属长套强调权力感，玳瑁短套偏向日常，长度差异直接影响角色的动作幅度设计。</p>
+              <div class="tags"><span>指甲套</span><span>动作幅度</span><span>材质</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="updates">
+        <div class="block-head">
+          <h2>最新更新与动态</h2>
+          <div class="desc">分集上线、档案解封与社区话题变化，逐条可追溯。</div>
+        </div>
+        <div class="dynamic">
+          <div class="dyn-row"><span class="dyn-time">12-03</span><span class="dyn-main"><b>《凤鸣岐山》第 9 集</b> 妲己入朝造型分镜上线，含 24 张逐帧截图。</span><span class="dyn-tag">分镜</span></div>
+          <div class="dyn-row"><span class="dyn-time">12-02</span><span class="dyn-main"><b>1990 版妆造手记</b> 补录 4 页，含冠饰底座草图与配色标注。</span><span class="dyn-tag">手记</span></div>
+          <div class="dyn-row"><span class="dyn-time">12-01</span><span class="dyn-main"><b>演员对照表</b> 新增林青禾条目，补全 2026 版表演取向说明。</span><span class="dyn-tag">对照</span></div>
+          <div class="dyn-row"><span class="dyn-time">11-30</span><span class="dyn-main"><b>狐尾造型争议长评</b> 置顶，讨论「妖气是否必须可视化」。</span><span class="dyn-tag">讨论</span></div>
+          <div class="dyn-row"><span class="dyn-time">11-29</span><span class="dyn-main"><b>商周回纹素材包</b> 解封，含 36 组可对照纹样。</span><span class="dyn-tag">素材</span></div>
+          <div class="dyn-row"><span class="dyn-time">11-27</span><span class="dyn-main"><b>温碧霞版水袖戏</b> 新增步态分析，标注 3 处重心转移。</span><span class="dyn-tag">表演</span></div>
+          <div class="dyn-row"><span class="dyn-time">11-25</span><span class="dyn-main"><b>《封神演义》嘉靖本</b> 妲己出场段落标点校订完成。</span><span class="dyn-tag">文本</span></div>
+          <div class="dyn-row"><span class="dyn-time">11-23</span><span class="dyn-main"><b>花钿纹样演变</b> 补充 2019 版金箔贴片工艺说明。</span><span class="dyn-tag">工艺</span></div>
+          <div class="dyn-row"><span class="dyn-time">11-21</span><span class="dyn-main"><b>眼线上挑角度</b> 重新测量，修正 2 处坐标误差。</span><span class="dyn-tag">修正</span></div>
+          <div class="dyn-row"><span class="dyn-time">11-19</span><span class="dyn-main"><b>社区投票</b> 开启「最贴近原著的妲己造型」评选，参与 1,870 人。</span><span class="dyn-tag">投票</span></div>
+        </div>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="channels">
+        <div class="block-head">
+          <h2>分类入口</h2>
+          <div class="desc">按具体检索方向组织，点击定位到对应栏目。</div>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="#featured"><b>影视版本</b><small>11 个妲己扮演版本逐条对照</small></a>
+          <a class="cat" href="#featured"><b>妆造拆解</b><small>冠饰、花钿、眼线与指甲套</small></a>
+          <a class="cat" href="#updates"><b>分集造型</b><small>186 张逐帧截图与出处标注</small></a>
+          <a class="cat" href="#depth"><b>演员对照</b><small>表演取向与骨相适配度</small></a>
+          <a class="cat" href="#news"><b>剧集定档</b><small>封神题材新剧排播信息</small></a>
+          <a class="cat" href="#depth"><b>神话考据</b><small>从《尚书》到平话的妖化路径</small></a>
+          <a class="cat" href="#comments"><b>造型长评</b><small>社区对具体造型的判断依据</small></a>
+          <a class="cat" href="#guide"><b>入坑路径</b><small>第一次接触该看哪一版</small></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block" id="depth">
+        <div class="block-head">
+          <h2>深度解析：三个版本，三种「妖」的定义</h2>
+          <span class="count-tag">约 480 字</span>
+        </div>
+        <div class="prose">
+          <p>
+            把 1990、2001、2026 三版妲己放在一起看，最大的差异不在服装，而在它们对「妖」这个字的理解方式。
+            这三种理解直接决定了妆造的方向，也决定了观众的第一反应。
+          </p>
+          <h3>1990 版：妖是视觉上的高对比</h3>
+          <p>
+            傅艺伟版的造型逻辑是「一眼可辨」。红与金的高饱和撞色、明显上挑的眼线、夸张的金属冠饰，
+            都在最短时间内完成角色说明。代价是细节层次被压缩，近景时妆面显得厚重。
+            这套逻辑成立的前提是当时的电视分辨率与观看距离，放在今天的高清屏幕上会被放大审视。
+          </p>
+          <h3>2001 版：妖是行为上的不对称</h3>
+          <p>
+            温碧霞版把重心从脸移到身体。水袖的垂坠感、步态中刻意的不对称、说话时略微偏头的角度，
+            共同制造一种「随时会靠近」的压迫感。服装颜色反而克制，多为暗红与墨绿。
+            这一版的判断标准因此变了：不是看造型够不够艳，而是看动作设计有没有信息量。
+          </p>
+          <h3>2026 版：妖是叙事上的留白</h3>
+          <p>
+            《凤鸣岐山》选择了一条更冒险的路：用青灰与暗金降低视觉刺激，把妖气交给镜头语言和留白。
+            单侧不对称冠饰暗示「不完整」，额间花钿面积缩小到几乎不可见。
+            支持者认为这更接近原著中「祸乱」的隐蔽性，反对者则认为失去了妖姬类型最基本的辨识度。
+          </p>
+          <ul>
+            <li><strong>看造型密度</strong>：元素越多越依赖分辨率，元素越少越依赖演员气场。</li>
+            <li><strong>看动作设计</strong>：妖气是否通过步态、手部动作单独建立，而不是只靠妆面。</li>
+            <li><strong>看文本依据</strong>：改编越接近平话体系，妖化程度通常越高；越接近史书叙述，越偏向政治隐喻。</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <h2>观看与判断路径</h2>
+          <div class="desc">第一次接触该从哪一版入手，以及如何判断一个造型值不值得细看。</div>
+        </div>
+        <div class="steps">
+          <div class="step"><b>先看 1990 版入宫戏</b><p>它几乎是后续所有妲己造型的参照原点，先建立「模板印象」，再看其他版本才有比较基准。</p></div>
+          <div class="step"><b>再看 2001 版水袖段落</b><p>重点不在脸，而在手部与步态。建议关掉字幕看一遍，注意力会自然落到动作设计上。</p></div>
+          <div class="step"><b>然后跳到 2026 版第 9 集</b><p>用最新版本检验自己的判断标准是否被前两版固化，这是最容易被忽略的一步。</p></div>
+          <div class="step"><b>最后回到妆造拆解条目</b><p>带着具体疑问去看冠饰结构与眼线角度，比泛泛浏览更容易形成自己的判断。</p></div>
+          <div class="step"><b>用长评交叉验证</b><p>挑 3 条立场不同的长评对照阅读，重点看它们引用了哪些具体镜头，而不是结论本身。</p></div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq">
+        <div class="block-head">
+          <h2>常见问答</h2>
+          <div class="desc">围绕版本差异、造型判断与文本依据的高频疑问。</div>
+        </div>
+
+        <details class="faq">
+          <summary>第一次接触妲己题材，从哪一版开始看比较好？</summary>
+          <div class="ans">建议从 1990 版入手。它的造型语言最直白，理解成本低，看完能快速建立「妖姬」的类型印象。之后再对比 2001 版和 2026 版，差异会非常明显。如果更在意表演而非造型，可以直接从 2001 版水袖段落开始。</div>
+        </details>
+        <details class="faq">
+          <summary>1990 版和 2001 版的妲己，核心区别到底在哪？</summary>
+          <div class="ans">核心区别是「妖」的载体不同。1990 版把妖气放在脸上，靠高饱和妆造完成说明；2001 版把妖气放在身体上，靠步态、手部动作和不对称姿态建立压迫感。前者是视觉判断，后者是行为判断，两套标准不能混用。</div>
+        </details>
+        <details class="faq">
+          <summary>为什么 2026 版妲己的造型争议这么大？</summary>
+          <div class="ans">因为它主动放弃了红金高对比这一沿用三十余年的类型符号，改用青灰与暗金。支持者认为这更贴近原著中祸乱的隐蔽性，反对者认为失去了妖姬类型最基本的辨识度。争议的本质是「类型符号」与「叙事合理性」之间的取舍。</div>
+        </details>
+        <details class="faq">
+          <summary>判断一个妲己造型好不好，通常看哪几个维度？</summary>
+          <div class="ans">常用三个维度：一是造型密度与分辨率的匹配度，元素过密在高清下容易显脏；二是妖气是否只依赖妆面，还是同时有动作设计支撑；三是与所依据文本的贴合度，平话体系偏妖化，史书叙述偏政治隐喻。</div>
+        </details>
+        <details class="faq">
+          <summary>封神题材的剧集一般多久会有新的妲己版本出现？</summary>
+          <div class="ans">没有固定周期，但大致呈现每五到八年一次的节奏，往往与神话剧的整体投资周期相关。近十年因为网络剧增多，版本更新频率略有加快，但真正形成讨论的仍是少数。</div>
+        </details>
+        <details class="faq">
+          <summary>额间花钿的面积变化，真的能反映角色妖化程度吗？</summary>
+          <div class="ans">在多数版本中确实存在正相关。花钿面积越大、工艺越复杂，通常对应角色「妖化」越明显的阶段；反之，面积缩小往往出现在强调悲剧性或人性残留的段落。不过这只是常见做法，并非所有版本都遵循。</div>
+        </details>
+      </section>
+
+      <!-- 8 评论 -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <h2>社区评论</h2>
+          <span class="count-tag">精选 16 条</span>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#8c1f3f">沈</span><b>沈砚舟</b><time>12-03</time></div><p>第 9 集那个单侧冠饰是真的妙，不对称一出来，整个人物的「不完整感」就立住了。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#b8873a">柳</span><b>柳三更</b><time>12-03</time></div><p>还是觉得 1990 版最对味，红金一上身就知道是谁，现在的版本太考验观众耐心了。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#2f6b5e">顾</span><b>顾青梧</b><time>12-02</time></div><p>水袖那段我反复看了五遍，重心转移设计得很细，可惜讨论的人不多。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#5e1029">裴</span><b>裴无咎</b><time>12-02</time></div><p>眼线角度那个量化对照挺有意思，27° 那版确实攻击性最强，但显老。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7a5a1e">苏</span><b>苏木白</b><time>12-01</time></div><p>中立说一句，2026 版造型单看是好看的，问题在于它不太像「妲己」，更像别的角色。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#8c1f3f">温</span><b>温以宁</b><time>12-01</time></div><p>花钿面积缩小这个观察很准，我回头翻了 2019 版，确实越到后面越小。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#2f6b5e">陆</span><b>陆知微</b><time>11-30</time></div><p>指甲套长度影响动作幅度，这个角度以前没想过，回去重看了一遍确实有差别。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#b8873a">程</span><b>程听雪</b><time>11-30</time></div><p>不太认同「妖气必须可视化」，留白处理反而更接近原著里那种说不清的祸乱。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#5e1029">江</span><b>江照野</b><time>11-29</time></div><p>嘉靖本那段校订做得很扎实，比很多泛泛而谈的考据文靠谱。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7a5a1e">许</span><b>许南枝</b><time>11-29</time></div><p>2001 版服装颜色克制这点很少人提，其实暗红配墨绿才是那版的精髓。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#2f6b5e">韩</span><b>韩ephemera</b><time>11-28</time></div><p>投票投了 1990 版，但心里知道 2026 版可能才是未来的方向，有点矛盾。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#8c1f3f">叶</span><b>叶明烛</b><time>11-27</time></div><p>冠饰三层结构拆解很实用，做手工的时候直接照着搭了个简化版。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#b8873a">秦</span><b>秦望舒</b><time>11-26</time></div><p>青灰暗金在暗光镜头里几乎看不清，这点导演组应该再想想。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#5e1029">方</span><b>方既白</b><time>11-25</time></div><p>步态分析那篇写得好，把「柔中带毒」讲清楚了，不是玄学。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#2f6b5e">邵</span><b>邵清和</b><time>11-24</time></div><p>希望能补一版 1980 年代的舞台剧造型，那批资料现在很难找了。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7a5a1e">薛</span><b>薛听澜</b><time>11-23</time></div><p>整体看下来，三版各有道理，硬要排名反而没意义。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <h2>相关资讯</h2>
+          <div class="desc">剧集排播、造型工艺与文本整理的近期动态。</div>
+        </div>
+        <div class="news">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/daji-news-fmqs/600/400" width="600" height="400" loading="lazy" alt="凤鸣岐山妲己入朝分镜剧照">
+            <div class="news-body">
+              <span class="date">2026-12-03</span>
+              <h3>《凤鸣岐山》第 9 集妲己入朝分镜公开</h3>
+              <p>共 24 张逐帧截图，重点展示单侧冠饰在侧光下的层次变化，附带造型指导的三段说明。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/daji-news-huadian/600/400" width="600" height="400" loading="lazy" alt="妲己额间花钿金箔贴片工艺特写">
+            <div class="news-body">
+              <span class="date">2026-11-30</span>
+              <h3>金箔花钿工艺说明补录完成</h3>
+              <p>补充 2019 版贴片的三层结构与固定方式，解释为何近景下仍能保持边缘锐利。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/daji-news-shangzhou/600/400" width="600" height="400" loading="lazy" alt="商周回纹素材包纹样示例">
+            <div class="news-body">
+              <span class="date">2026-11-29</span>
+              <h3>商周回纹素材包解封，含 36 组纹样</h3>
+              <p>按几何类型分组，标注每组纹样可对应的冠饰部位，便于做造型临摹与比对。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/daji-news-jiajing/600/400" width="600" height="400" loading="lazy" alt="封神演义嘉靖本妲己出场段落书页">
+            <div class="news-body">
+              <span class="date">2026-11-25</span>
+              <h3>嘉靖本妲己出场段落标点校订完成</h3>
+              <p>修正 7 处断句，其中 2 处影响对「妖化」程度的理解，已在考据条目中标注。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/daji-news-vote/600/400" width="600" height="400" loading="lazy" alt="妲己造型社区投票页面示意">
+            <div class="news-body">
+              <span class="date">2026-11-19</span>
+              <h3>「最贴近原著的妲己造型」投票开启</h3>
+              <p>参与人数已达 1,870 人，1990 版暂列第一，2026 版在 30 岁以下参与者中领先。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/daji-news-yanxian/600/400" width="600" height="400" loading="lazy" alt="妲己眼线上挑角度测量示意图">
+            <div class="news-body">
+              <span class="date">2026-11-21</span>
+              <h3>眼线上挑角度重新测量，修正两处坐标</h3>
+              <p>调整后 2001 版角度由 19° 修正为 22°，对应结论同步更新，攻击性排序发生变化。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="related">
+        <div class="block-head">
+          <h2>延伸方向</h2>
+          <div class="desc">从造型话题延伸出去的具体条目与文本方向。</div>
+        </div>
+        <div class="rec-tags">
+          <a href="#depth">平话体系与史书叙述的差异</a>
+          <a href="#featured">狐尾造型的可视化争议</a>
+          <a href="#featured">指甲套与动作幅度设计</a>
+          <a href="#news">封神题材排播周期</a>
+          <a href="#depth">骨相适配与选角逻辑</a>
+          <a href="#guide">水袖步态的重心转移</a>
+          <a href="#faq">花钿面积与妖化阶段</a>
+          <a href="#comments">低饱和造型的暗光问题</a>
+        </div>
+      </section>
+
+      <!-- 11 榜单 -->
+      <section class="block" id="rank">
+        <div class="block-head">
+          <h2>版本热度榜</h2>
+          <div class="desc">按站内条目访问、收藏与长评数量综合排序，每周更新。</div>
+        </div>
+        <div class="rank">
+          <div class="rank-row"><span class="no">1</span><span class="nm">《凤鸣岐山》妲己<small>2026 · 青灰暗金</small><div class="meter"><i style="width:96%"></i></div></span><span class="val">9.8</span></div>
+          <div class="rank-row"><span class="no">2</span><span class="nm">傅艺伟版妲己<small>1990 · 红金妆造</small><div class="meter"><i style="width:94%"></i></div></span><span class="val">9.6</span></div>
+          <div class="rank-row"><span class="no">3</span><span class="nm">温碧霞版妲己<small>2001 · 水袖薄纱</small><div class="meter"><i style="width:90%"></i></div></span><span class="val">9.2</span></div>
+          <div class="rank-row"><span class="no">4</span><span class="nm">王丽坤版妲己<small>2019 · 清冷骨相</small><div class="meter"><i style="width:82%"></i></div></span><span class="val">8.4</span></div>
+          <div class="rank-row"><span class="no">5</span><span class="nm">林青禾版妲己<small>2026 · 舞台剧改编</small><div class="meter"><i style="width:78%"></i></div></span><span class="val">8.1</span></div>
+          <div class="rank-row"><span class="no">6</span><span class="nm">动画电影版妲己<small>2023 · 三维建模</small><div class="meter"><i style="width:71%"></i></div></span><span class="val">7.6</span></div>
+        </div>
+      </section>
+
+      <!-- 12 时间线 -->
+      <section class="block" id="timeline">
+        <div class="block-head">
+          <h2>妲己影视形象年表</h2>
+          <div class="desc">按播出年份排列，标注造型路线关键词。</div>
+        </div>
+        <div class="prose">
+          <ul class="timeline">
+            <li><span class="yr">1990</span><p>傅艺伟版播出，红金高对比妆造成为类型模板。</p></li>
+            <li><span class="yr">2001</span><p>温碧霞版转向水袖与步态设计，妖气行为化。</p></li>
+            <li><span class="yr">2006</span><p>动画改编版引入三维建模，冠饰结构首次可自由变形。</p></li>
+            <li><span class="yr">2014</span><p>网剧版本尝试短打造型，弱化冠饰，争议较大。</p></li>
+            <li><span class="yr">2019</span><p>王丽坤版采用清冷骨相，金箔贴片工艺成为讨论焦点。</p></li>
+            <li><span class="yr">2023</span><p>动画电影版以低饱和渲染重塑狐纹冠，观众评价两极。</p></li>
+            <li><span class="yr">2026</span><p>《凤鸣岐山》以青灰暗金与单侧冠饰开启新一轮审美转向。</p></li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- 右辅助栏 -->
+    <aside class="side-right" aria-label="辅助栏">
+      <div class="sticky-side">
+        <div class="side-card">
+          <div class="side-title">站内查找结果</div>
+          <p id="searchHint" style="font-size:12.5px;color:var(--muted);margin:0 0 10px;line-height:1.7;">
+            输入「冠饰」「水袖」「花钿」等词，可直接筛出下方条目。
+          </p>
+          <div id="searchResult" style="font-size:12.5px;color:var(--ink-soft);line-height:1.7;"></div>
+        </div>
+        <div class="side-card">
+          <div class="side-title">造型要素速查</div>
+          <ul class="chan">
+            <li><a href="#featured">狐耳冠饰 <span class="n">7 版</span></a></li>
+            <li><a href="#featured">额间花钿 <span class="n">9 版</span></a></li>
+            <li><a href="#featured">眼线上挑 <span class="n">9 版</span></a></li>
+            <li><a href="#featured">指甲套 <span class="n">5 版</span></a></li>
+            <li><a href="#depth">水袖步态 <span class="n">3 版</span></a></li>
+            <li><a href="#timeline">配色方案 <span class="n">11 版</span></a></li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <div class="side-title">社区当前焦点</div>
+          <ul class="upd-list">
+            <li><span class="t">焦点</span><span class="c">青灰造型在暗光下是否可辨</span></li>
+            <li><span class="t">焦点</span><span class="c">单侧冠饰是否破坏对称美感</span></li>
+            <li><span class="t">焦点</span><span class="c">妖气该不该可视化</span></li>
+            <li><span class="t">焦点</span><span class="c">花钿缩小是否等于弱化妖性</span></li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <span class="brand-name">妲己祼女</span>
+        <p>以《封神演义》妲己形象为核心的影像与造型档案，覆盖影视版本、妆造拆解、神话考据与社区讨论，供古典神话爱好者与影视考据读者查阅。</p>
+      </div>
+      <div class="foot-col">
+        <h4>档案栏目</h4>
+        <ul>
+          <li><a href="#featured">影视版本</a></li>
+          <li><a href="#featured">妆造拆解</a></li>
+          <li><a href="#updates">分集造型</a></li>
+          <li><a href="#depth">演员对照</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>阅读方向</h4>
+        <ul>
+          <li><a href="#depth">神话考据</a></li>
+          <li><a href="#guide">观看路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#timeline">版本年表</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#comments">造型长评</a></li>
+          <li><a href="#rank">热度榜单</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#related">延伸方向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>站内条目名称、热度数值与评分均为示例性内容，用于说明档案结构。</span>
+      <span>© 2026 妲己祼女档案 · 内容整理与社区讨论</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('q');
+  var result = document.getElementById('searchResult');
+  var hint = document.getElementById('searchHint');
+  var toast = document.getElementById('toast');
+  var tTimer;
+
+  var index = [
+    {t:'傅艺伟版妲己', k:'1990 红金 冠饰 眼线 入宫戏', href:'#featured'},
+    {t:'温碧霞版妲己', k:'2001 水袖 薄纱 步态 柔媚', href:'#featured'},
+    {t:'王丽坤版妲己', k:'2019 清冷 骨相 金箔 花钿', href:'#featured'},
+    {t:'凤鸣岐山妲己', k:'2026 青灰 暗金 单侧冠饰 分镜', href:'#featured'},
+    {t:'狐耳冠饰结构拆解', k:'冠饰 底座 主冠 垂饰 材质', href:'#featured'},
+    {t:'额间花钿纹样演变', k:'花钿 金箔 贴片 纹样 妖化', href:'#featured'},
+    {t:'眼尾上挑弧度对照', k:'眼线 角度 攻击性 量化', href:'#featured'},
+    {t:'指甲套长度与材质', k:'指甲套 动作 幅度 材质', href:'#featured'},
+    {t:'水袖步态分析', k:'水袖 步态 重心 表演', href:'#updates'},
+    {t:'嘉靖本妲己出场段落', k:'封神演义 嘉靖本 文本 校订', href:'#news'}
+  ];
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  function render(q){
+    var key = q.trim().toLowerCase();
+    result.innerHTML = '';
+    if(!key){
+      hint.style.display = 'block';
+      return;
+    }
+    hint.style.display = 'none';
+    var hit = index.filter(function(item){
+      return (item.t + ' ' + item.k).toLowerCase().indexOf(key) > -1;
+    });
+    if(!hit.length){
+      result.innerHTML = '<p style="margin:0;color:#8c1f3f;">未找到匹配「' + escapeHtml(q) + '」的条目，可试试「冠饰」「水袖」「花钿」「眼线」。</p>';
+      return;
+    }
+    var html = '<ul style="list-style:none;padding:0;margin:0;">';
+    hit.forEach(function(item){
+      html += '<li style="padding:6px 0;border-bottom:1px dashed #e3d5cc;">'
+           + '<a href="' + item.href + '" style="font-size:12.5px;color:#8c1f3f;text-decoration:none;">' + escapeHtml(item.t) + '</a>'
+           + '<br><span style="color:#7c6a72;font-size:11.5px;">' + escapeHtml(item.k) + '</span></li>';
+    });
+    html += '</ul>';
+    result.innerHTML = html;
+  }
+
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  input.addEventListener('input', function(){ render(input.value); });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = input.value.trim();
+    if(!q){ showToast('请输入条目、演员或造型关键词'); return; }
+    render(q);
+    var first = result.querySelector('a');
+    if(first){ first.click(); showToast('已定位到匹配条目'); }
+    else { showToast('没有找到匹配条目'); }
+  });
+})();
+</script>
+</body>
+                                                                                                                                                                  </html>
